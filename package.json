@@ -1,0 +1,15 @@
+{
+  "name": "youtube-live-chat-viewer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "apify-client": "^2.12.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  }
+}
