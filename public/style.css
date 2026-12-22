@@ -1,0 +1,60 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #0f1117; color: #fff; }
+.app { max-width: 1100px; margin: auto; padding: 20px; }
+.header { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 20px 0; border-bottom: 1px solid #292d38; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand h1 { font-size: 21px; }
+.brand small { display: block; color: #9298a8; margin-top: 4px; }
+.youtube-icon { background: #ff0033; padding: 10px 14px; border-radius: 10px; }
+.connection { display: flex; align-items: center; gap: 8px; color: #aaa; font-size: 13px; }
+.status-dot { width: 9px; height: 9px; border-radius: 50%; background: #777; }
+.status-dot.connected { background: #22c55e; box-shadow: 0 0 10px #22c55e; }
+.control-panel { background: #191d27; padding: 22px; border-radius: 12px; margin-top: 25px; }
+.control-panel label { display: block; margin-bottom: 12px; color: #bbb; }
+.input-group { display: flex; gap: 10px; }
+input { flex: 1; min-width: 0; padding: 14px; background: #10131b; border: 1px solid #343a49; border-radius: 7px; color: white; outline: none; }
+input:focus { border-color: #ff334f; }
+button { background: #ff0033; border: 0; border-radius: 7px; color: white; padding: 0 24px; font-weight: bold; cursor: pointer; }
+button:hover { background: #d9002b; }
+button:disabled { opacity: .6; cursor: not-allowed; }
+.error-message { color: #ff8b9b; font-size: 13px; margin-top: 10px; }
+.stream-title { color: #d5d9e4; margin-top: 12px; font-size: 14px; }
+.stats { display: flex; gap: 35px; margin-top: 25px; }
+.stat { display: flex; flex-direction: column; gap: 5px; }
+.stat span { font-size: 23px; font-weight: bold; }
+.stat small { color: #9298a8; }
+.chat-container { margin-top: 25px; background: #191d27; border: 1px solid #292d38; border-radius: 12px; overflow: hidden; }
+.chat-header { padding: 18px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #292d38; }
+.chat-header h2 { font-size: 17px; }
+.live-label { color: #ff405b; font-size: 12px; font-weight: bold; }
+.chat-messages { height: 600px; overflow-y: auto; padding: 15px; }
+.empty-state { text-align: center; padding: 130px 10px; color: #9298a8; }
+.empty-state div { font-size: 45px; margin-bottom: 15px; }
+.empty-state h3 { color: white; margin-bottom: 10px; }
+.message { display: flex; gap: 12px; padding: 12px 10px; border-bottom: 1px solid #292d38; animation: appear .25s ease; }
+@keyframes appear { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.avatar { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; background: #343a49; flex-shrink: 0; }
+.message-content { flex: 1; min-width: 0; }
+.message-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.username { font-size: 13px; font-weight: bold; color: #d5d9e4; }
+.time { color: #777f90; font-size: 11px; }
+.message-text { margin-top: 6px; font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; color: #f1f2f5; }
+.badge { font-size: 10px; padding: 3px 6px; border-radius: 4px; background: #353b4b; color: #d5d9e4; }
+.owner { background: #c0392b; }
+.moderator { background: #187b55; }
+.member { background: #5141a5; }
+.super-chat { background: #253b57; border-left: 4px solid #32aaff; border-radius: 6px; margin-bottom: 5px; }
+.super-amount { display: inline-block; color: #66c4ff; font-weight: bold; margin-top: 6px; font-size: 13px; }
+.membership { background: #30264d; border-left: 4px solid #a78bfa; border-radius: 6px; margin-bottom: 5px; }
+.event-message { color: #b7a4ff; font-size: 13px; padding: 10px; }
+.chat-footer { display: flex; justify-content: space-between; padding: 13px 18px; border-top: 1px solid #292d38; color: #858b9b; font-size: 11px; }
+@media (max-width: 600px) {
+  .app { padding: 12px; }
+  .header { align-items: flex-start; }
+  .brand h1 { font-size: 17px; }
+  .input-group { flex-direction: column; }
+  button { padding: 14px; }
+  .stats { justify-content: space-between; gap: 10px; }
+  .chat-messages { height: 70vh; }
+  .connection { font-size: 11px; }
+}
