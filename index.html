@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A YouTube live chat viewer powered by Apify.">
+  <title>YouTube Live Chat Viewer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <span class="youtube-icon" aria-hidden="true">▶</span>
+        <div>
+          <h1>Live Chat Viewer</h1>
+          <small>Real-time YouTube chat monitor</small>
+        </div>
+      </div>
+      <div class="connection">
+        <span id="statusDot" class="status-dot"></span>
+        <span id="statusText">Disconnected</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="control-panel">
+        <label for="videoUrl">YouTube Live Stream URL</label>
+        <div class="input-group">
+          <input id="videoUrl" type="url"
+            value="https://www.youtube.com/watch?v=BZ_UzbpMjMg"
+            placeholder="Paste a YouTube live stream URL">
+          <button id="startBtn" type="button">Start Chat</button>
+        </div>
+        <p id="errorMessage" class="error-message" role="alert"></p>
+
+        <div class="stats">
+          <div class="stat"><span id="messageCount">0</span><small>Messages</small></div>
+          <div class="stat"><span id="superChatCount">0</span><small>Super Chats</small></div>
+          <div class="stat"><span id="memberCount">0</span><small>Membership events</small></div>
+        </div>
+      </section>
+
+      <section class="chat-container" aria-label="Live chat">
+        <div class="chat-header">
+          <h2>Live Messages</h2>
+          <span class="live-label">● LIVE</span>
+        </div>
+        <div id="chatMessages" class="chat-messages" aria-live="polite">
+          <div class="empty-state">
+            <div aria-hidden="true">💬</div>
+            <h3>Waiting for messages</h3>
+            <p>Enter a live stream URL and select Start Chat.</p>
+          </div>
+        </div>
+        <div class="chat-footer">
+          <span>Powered by Apify</span>
+          <span id="lastUpdate">Waiting...</span>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
